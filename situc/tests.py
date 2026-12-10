@@ -4,7 +4,7 @@ import tempfile
 from django.contrib.auth import get_user_model
 from django.contrib.auth.models import Permission
 from django.core.files.uploadedfile import SimpleUploadedFile
-from django.test import Client, TestCase, override_settings
+from django.test import Client, SimpleTestCase, TestCase, override_settings
 from django.urls import reverse
 
 from .models import (
@@ -30,6 +30,19 @@ from .models import (
     UploadedAsset,
     VisionItem,
 )
+from .storage import UploadedAssetCloudinaryStorage
+
+
+class UploadedAssetCloudinaryStorageTests(SimpleTestCase):
+    def test_pdf_files_use_raw_cloudinary_resources(self):
+        storage = UploadedAssetCloudinaryStorage()
+
+        self.assertEqual(storage._get_resource_type("uploads/report.pdf"), "raw")
+
+    def test_images_use_image_cloudinary_resources(self):
+        storage = UploadedAssetCloudinaryStorage()
+
+        self.assertEqual(storage._get_resource_type("uploads/photo.PNG"), "image")
 
 
 class AssociateOrganizationTests(TestCase):
