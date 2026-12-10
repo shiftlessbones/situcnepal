@@ -1,0 +1,661 @@
+{
+  "associateOrganizations": [
+    {
+      "id": "IMPWO",
+      "name": "Independent Media and Printing Worker's Organization",
+      "sector": "Media & Printing",
+      "description": "Advancing dignity, social justice and fair working conditions for workers across Nepal.",
+      "shortName": "IMPWO",
+      "logo": "/logo.png"
+    }
+  ],
+  "bidhanDocuments": [
+    {
+      "id": "IMPWO-bidhan",
+      "organizationId": "IMPWO",
+      "organizationName": "Independent Media and Printing Worker's Organization",
+      "shortName": "IMPWO",
+      "title": "Organization Statute",
+      "nepaliTitle": "संगठन विधान",
+      "revision": "Revised 2077",
+      "description": "The governing statute outlining the organization’s structure, membership and responsibilities.",
+      "logoUrl": "/logo.png",
+      "pdfUrl": "/bidhan/org-1.pdf"
+    }
+  ],
+  "centralCommitteeMembers": [
+    {
+      "id": 1,
+      "priority": 1,
+      "name": "Committee Member One",
+      "position": "Chairperson",
+      "organization": "SITUC Nepal",
+      "initials": "CM",
+      "photo": "/logo.png",
+      "bio": "Provides strategic leadership to the central committee and represents the organization at the national level."
+    }
+  ],
+  "constitutionData": {
+    "eyebrow": "Official Document",
+    "title": "Constitution of SITUC Nepal",
+    "nepaliTitle": "समाजवादी ट्रेड युनियन महासंघ नेपालको विधान",
+    "description": "The official constitution defining the confederation’s principles, objectives, institutional structure, membership and governance.",
+    "revision": "Current Edition",
+    "publishedDate": "2081",
+    "language": "Nepali",
+    "documentType": "PDF",
+    "pdfUrl": "/bidhan/situc.pdf",
+    "fileName": "situc-nepal-constitution.pdf",
+    "emptyState": {
+      "title": "Constitution PDF is being prepared",
+      "message": "The official document will be available to read and download here as soon as the approved PDF is uploaded."
+    }
+  },
+  "nepaliCalendarData": {
+    "year": 2084,
+    "yearLabel": "२०८४",
+    "month": 1,
+    "monthName": "वैशाख",
+    "monthNameEnglish": "Baisakh",
+    "daysInMonth": 31,
+    "firstWeekday": 3,
+    "gregorianRange": "14 April – 14 May 2027",
+    "weekdays": [
+      "आइत",
+      "सोम",
+      "मंगल",
+      "बुध",
+      "बिहि",
+      "शुक्र",
+      "शनि"
+    ]
+  },
+  "eventsData": [
+    {
+      "id": "national-workers-assembly",
+      "title": "National Workers’ Assembly",
+      "category": "National Assembly",
+      "status": "Registration Open",
+      "dateTime": "2027-05-01T10:00:00+05:45",
+      "nepaliDay": 18,
+      "nepaliDate": "१८ वैशाख २०८४",
+      "time": "10:00 AM – 3:30 PM",
+      "location": "Kathmandu, Nepal",
+      "venue": "SITUC National Conference Hall",
+      "photo": null,
+      "photoAlt": "Workers participating in the National Workers’ Assembly",
+      "summary": "A national gathering to discuss workers’ priorities, policy concerns and the future direction of collective action.",
+      "description": "The National Workers’ Assembly brings representatives, organizers and workers together for focused dialogue on employment, social protection, workplace rights and movement priorities.",
+      "agenda": [
+        "National labor situation and emerging worker priorities",
+        "Social security and decent work policy dialogue",
+        "Sector reports and collective action planning"
+      ],
+      "contact": "events@situc.org.np"
+    },
+    {
+      "id": "occupational-safety-workshop",
+      "title": "Occupational Safety Workshop",
+      "category": "Training",
+      "status": "Upcoming",
+      "dateTime": "2027-05-08T11:00:00+05:45",
+      "nepaliDay": 25,
+      "nepaliDate": "२५ वैशाख २०८४",
+      "time": "11:00 AM – 2:00 PM",
+      "location": "Biratnagar, Nepal",
+      "venue": "Provincial Workers’ Centre",
+      "photo": null,
+      "photoAlt": "Participants attending an occupational safety workshop",
+      "summary": "Practical training on identifying workplace hazards, documenting risks and strengthening prevention practices.",
+      "description": "This workshop supports workers and representatives with practical tools for recognizing occupational risks, reporting safety concerns and participating in constructive workplace prevention.",
+      "agenda": [
+        "Identifying common occupational hazards",
+        "Workplace reporting and documentation",
+        "Worker participation in safety planning"
+      ],
+      "contact": "training@situc.org.np"
+    },
+    {
+      "id": "women-workers-dialogue",
+      "title": "Women Workers’ Policy Dialogue",
+      "category": "Policy Dialogue",
+      "status": "Upcoming",
+      "dateTime": "2027-05-14T09:30:00+05:45",
+      "nepaliDay": 31,
+      "nepaliDate": "३१ वैशाख २०८४",
+      "time": "9:30 AM – 1:00 PM",
+      "location": "Pokhara, Nepal",
+      "venue": "Workers’ Dialogue Centre",
+      "photo": null,
+      "photoAlt": "Women workers participating in a policy dialogue",
+      "summary": "A focused dialogue on representation, workplace equality, care responsibilities and leadership.",
+      "description": "Women workers from different sectors will share experiences and develop practical recommendations for stronger representation, equal opportunity and responsive labor policy.",
+      "agenda": [
+        "Women’s representation in workplace decision-making",
+        "Equality, care work and social protection",
+        "Leadership pathways and policy recommendations"
+      ],
+      "contact": "equality@situc.org.np"
+    }
+  ],
+  "navPageCards": [
+    {
+      "id": 1,
+      "title": "About Us",
+      "description": "Learn about SITUC, our leadership, core vision, and affiliate union organizations across Nepal.",
+      "image": "/logo.png",
+      "link": "/About_us/associate-organization"
+    },
+    {
+      "id": 2,
+      "title": "Campaigns",
+      "description": "Explore our active movements advocating for workers rights, fair wages, and safe labor environments.",
+      "image": "/logo.png",
+      "link": "/campaigns"
+    },
+    {
+      "id": 3,
+      "title": "Policy & Research",
+      "description": "Access key labor policy research, legal frameworks, and policy papers protecting national workforce.",
+      "image": "/logo.png",
+      "link": "/policy-and-research"
+    },
+    {
+      "id": 4,
+      "title": "Newsroom",
+      "description": "Stay updated with our latest press releases, media coverage, and official statements.",
+      "image": "/logo.png",
+      "link": "/Newsroom"
+    },
+    {
+      "id": 5,
+      "title": "Projects",
+      "description": "Discover key initiatives, worker support programs, and community impact projects.",
+      "image": "/logo.png",
+      "link": "/projects"
+    },
+    {
+      "id": 6,
+      "title": "Events",
+      "description": "View upcoming rallies, union conferences, workshops, and flagship calendar events.",
+      "image": "/logo.png",
+      "link": "/events"
+    }
+  ],
+  "historyData": [
+    {
+      "id": 1,
+      "yearBS": "2063 BS",
+      "yearAD": "2006 AD",
+      "title": "Establishment of SITUC",
+      "description": "In 2063 BS (2006 AD), SITUC was officially founded as an independent socialist trade union confederation to safeguard worker rights, advocate for fair wages, and build labor solidarity across Nepal.",
+      "imageSrc": "/images/situc-2063.jpg"
+    },
+    {
+      "id": 2,
+      "yearBS": "2067 BS",
+      "yearAD": "2010 AD",
+      "title": "National Sector Expansion",
+      "description": "SITUC established formal union presence in construction, agriculture, transport, and factory worker associations across all major industrial districts in Nepal.",
+      "imageSrc": "/images/situc-2067.jpg"
+    },
+    {
+      "id": 3,
+      "yearBS": "2072 BS",
+      "yearAD": "2015 AD",
+      "title": "Post-Earthquake Relief & Rights Mobilization",
+      "description": "Directly mobilized emergency relief, workplace safety protocols, and welfare support funds for thousands of affected laborers following the major national earthquake.",
+      "imageSrc": "/images/situc-2072.jpg"
+    },
+    {
+      "id": 4,
+      "yearBS": "2074 BS",
+      "yearAD": "2017 AD",
+      "title": "Social Security Act Enactment",
+      "description": "Spearheaded critical policy advocacy leading directly to the historic enactment of Nepal’s Social Security Act for formal and informal workers.",
+      "imageSrc": "/images/situc-2074.jpg"
+    },
+    {
+      "id": 5,
+      "yearBS": "2078 BS",
+      "yearAD": "2021 AD",
+      "title": "Migrant & Diaspora Worker Rights Initiative",
+      "description": "Expanded global international union partnerships to protect Nepali diaspora workers and ensure social security coverage abroad.",
+      "imageSrc": "/images/situc-2078.jpg"
+    },
+    {
+      "id": 6,
+      "yearBS": "2082 BS",
+      "yearAD": "2025 AD",
+      "title": "Digital Unionization & Knowledge Economy",
+      "description": "Launched digital membership registration, capacity building platforms, and youth worker leadership academies nationwide.",
+      "imageSrc": "/images/situc-2082.jpg"
+    }
+  ],
+  "introductionData": {
+    "eyebrow": "About SITUC Nepal",
+    "title": "A united voice for dignity, justice and decent work",
+    "lead": "SITUC Nepal brings workers and organizations together to build fair workplaces, protect labour rights and strengthen democratic trade union values across Nepal.",
+    "paragraphs": [
+      "Our work is grounded in solidarity. We connect workers from different sectors, communities and regions so that their shared concerns can shape stronger policies and better working conditions.",
+      "Through organization, education and collective action, SITUC Nepal supports a future where every worker is respected, represented and able to participate in decisions that affect their life and livelihood."
+    ],
+    "principles": [
+      {
+        "number": "01",
+        "title": "Solidarity",
+        "description": "We stand together across sectors and communities, recognizing that collective strength creates lasting progress."
+      },
+      {
+        "number": "02",
+        "title": "Dignity",
+        "description": "We believe every worker deserves respect, safety, fair treatment and a meaningful voice at work."
+      },
+      {
+        "number": "03",
+        "title": "Justice",
+        "description": "We advocate for equal rights, accountable institutions and opportunities that leave no worker behind."
+      }
+    ],
+    "commitment": {
+      "label": "Our commitment",
+      "title": "Organizing today for a fairer tomorrow",
+      "description": "We remain committed to responsible representation, inclusive participation and practical action that improves the everyday lives of workers throughout Nepal."
+    }
+  },
+  "leadershipMessages": [
+    {
+      "id": "president",
+      "role": "President",
+      "name": "President Name",
+      "photo": null,
+      "salutation": "Dear colleagues, partners and members,",
+      "message": [
+        "It is an honour to serve a movement built on the strength, courage and solidarity of working people. SITUC Nepal exists because workers across sectors and communities believe that a fairer future can be achieved when we organize and speak with one voice.",
+        "Our responsibility is to protect dignity at work while preparing our movement for a changing world. We must continue to strengthen representation, support young workers, promote equality and ensure that every member can participate meaningfully in the decisions that shape their livelihood.",
+        "Together, we will continue building a democratic, inclusive and accountable trade union movement that delivers practical progress for workers throughout Nepal."
+      ],
+      "closing": "In solidarity,"
+    },
+    {
+      "id": "vice-president",
+      "role": "Vice President",
+      "name": "Vice President Name",
+      "photo": null,
+      "salutation": "Respected members and friends,",
+      "message": [
+        "Our shared work is rooted in listening to workers and turning their experiences into collective action. Every workplace challenge reminds us why strong organization, informed leadership and mutual support remain essential.",
+        "As Vice President, I am committed to supporting our affiliates, expanding participation and helping the organization respond effectively to the needs of workers in every region and sector.",
+        "The progress we seek depends on trust, cooperation and consistent effort. I look forward to working alongside each of you as we advance decent work and social justice."
+      ],
+      "closing": "With respect and solidarity,"
+    }
+  ],
+  "newsItems": [
+    {
+      "id": 1,
+      "category": "Featured Story",
+      "title": "Seven strategies to prevent workplace injury and support policy-makers",
+      "date": "July 28, 2026",
+      "excerpt": "Occupational health safety saves lives each year. SITUC outlines evidence-based strategies, including safer infrastructure, union representative training, and hazard prevention.",
+      "link": "/Newsroom",
+      "image": "/logo.png"
+    },
+    {
+      "id": 2,
+      "category": "Campus & Youth",
+      "title": "Welcome to the SITUC Network, Delegates",
+      "date": "July 25, 2026",
+      "excerpt": "SITUC welcomes new union delegates to the central committee platform to support worker rights and leadership.",
+      "link": "/Newsroom",
+      "image": "/logo.png"
+    },
+    {
+      "id": 3,
+      "category": "Archive & Policy",
+      "title": "Virtual Labour Rights Museum & Archives",
+      "date": "July 20, 2026",
+      "excerpt": "Explore global trade union history, inspiring stories, and educational resources covering worker movements.",
+      "link": "/Newsroom",
+      "image": "/logo.png"
+    },
+    {
+      "id": 4,
+      "category": "Podcast Feature",
+      "title": "Use AI responsibly for a better working world",
+      "date": "July 15, 2026",
+      "excerpt": "We must ensure technology empowers workforce development without replacing fair labor practices. In this episode, leaders discuss digital literacy and the future of work.",
+      "link": "/Newsroom",
+      "image": "/logo.png"
+    }
+  ],
+  "pastVictoriesData": {
+    "eyebrow": "Our Collective Record",
+    "title": "Past victories that moved workers forward",
+    "description": "A timeline of campaigns, negotiations and public actions that delivered meaningful progress for workers and their communities.",
+    "instruction": "Select a milestone to read the full story.",
+    "victories": [
+      {
+        "id": "minimum-wage-review",
+        "year": "2024",
+        "date": "July 2024",
+        "title": "National minimum wage review",
+        "photo": "/logo.png",
+        "photoAlt": "Workers participating in the national minimum wage campaign",
+        "summary": "Collective advocacy helped place workers’ living costs at the centre of the national wage discussion.",
+        "explanation": "SITUC Nepal and its partners coordinated worker consultations, documented changes in household costs and brought those findings into the national dialogue. The campaign strengthened the case for a timely, evidence-based review of minimum wage standards.",
+        "outcome": "A stronger national commitment to regular and evidence-based wage review.",
+        "category": "Fair Wages"
+      },
+      {
+        "id": "social-security-access",
+        "year": "2022",
+        "date": "November 2022",
+        "title": "Expanded social security awareness",
+        "photo": "/logo.png",
+        "photoAlt": "A social security awareness session for workers",
+        "summary": "A coordinated workplace campaign helped more workers understand and access social protection.",
+        "explanation": "Union educators and local representatives organized information sessions across multiple sectors. Workers received practical guidance on enrollment, contributions and available protections, while employers were encouraged to meet their responsibilities.",
+        "outcome": "Greater worker awareness and participation in social security programs.",
+        "category": "Social Protection"
+      },
+      {
+        "id": "workplace-safety",
+        "year": "2020",
+        "date": "September 2020",
+        "title": "Safer workplace protections",
+        "photo": "/logo.png",
+        "photoAlt": "Workers discussing workplace health and safety",
+        "summary": "Worker-led reporting and negotiation improved the visibility of occupational safety concerns.",
+        "explanation": "Representatives gathered workplace evidence, consulted affected workers and advanced clear safety recommendations. The effort helped establish stronger dialogue around protective equipment, reporting procedures and employer accountability.",
+        "outcome": "Improved safety dialogue and clearer workplace reporting practices.",
+        "category": "Health & Safety"
+      },
+      {
+        "id": "women-leadership",
+        "year": "2018",
+        "date": "March 2018",
+        "title": "Women’s participation in union leadership",
+        "photo": "/logo.png",
+        "photoAlt": "Women workers participating in union leadership",
+        "summary": "An organizing initiative opened more space for women workers in representative and leadership roles.",
+        "explanation": "The campaign combined leadership development, workplace outreach and internal policy advocacy. It recognized that meaningful representation requires women workers to participate directly in planning, negotiation and decision-making.",
+        "outcome": "Broader participation of women in union structures and leadership development.",
+        "category": "Equal Representation"
+      }
+    ]
+  },
+  "policyResearchData": {
+    "eyebrow": "Policy & Research",
+    "title": "A policy foundation for dignity, justice and workers’ power",
+    "description": "SITUC Nepal’s constitutional policy connects an independent trade union movement with research, representation, social protection and practical institutions for working people.",
+    "sections": [
+      {
+        "id": "preamble",
+        "number": "01",
+        "title": "Preamble & Ideological Policy",
+        "nepaliTitle": "प्रस्तावना",
+        "introduction": "The preamble establishes the ideological direction of an independent, progressive and exploitation-free labor movement.",
+        "points": [
+          {
+            "title": "Alternative Trade Union Movement",
+            "description": "Policy is established to build an independent, progressive and self-respecting labor movement that advocates for workers’ rights across all formal and informal sectors.",
+            "reference": "[2]"
+          },
+          {
+            "title": "Anti-Exploitation & National Capital",
+            "description": "The Bidhan explicitly opposes comprador capitalism and focuses on developing national capital to transform the socio-economic status of the working class.",
+            "reference": "[2]"
+          },
+          {
+            "title": "Guaranteed Fundamental Needs",
+            "description": "SITUC’s policy commits to securing food, shelter, clothing, education, healthcare and employment for workers, toward creating an exploitation-free society.",
+            "reference": "[2]"
+          }
+        ]
+      },
+      {
+        "id": "constitutional-objectives",
+        "number": "02",
+        "title": "Core Constitutional Objectives",
+        "nepaliTitle": "दफा ५: उद्देश्यहरू",
+        "introduction": "The constitutional objectives connect workplace rights with living standards, social protection and employment policy.",
+        "points": [
+          {
+            "title": "Worker Rights & Living Standards",
+            "description": "Protecting and promoting the professional rights and interests of workers while elevating their economic living standards and workplace health security.",
+            "clause": "Clause 5-ख, 5-ग",
+            "reference": "[3]"
+          },
+          {
+            "title": "Industrial Harmony",
+            "description": "Facilitating cooperative and mutually responsible relationships between workers and management.",
+            "clause": "Clause 5-घ",
+            "reference": "[3]"
+          },
+          {
+            "title": "Social Protection & Rights",
+            "description": "Active advocacy for comprehensive social security, gender equality, elimination of child labor, human rights and environmental protection.",
+            "clause": "Clause 5-ठ, 5-ड",
+            "reference": "[3]"
+          },
+          {
+            "title": "Labor Market Information",
+            "description": "Expanding the labor market and disseminating labor-related information and data.",
+            "clause": "Clause 5-छ",
+            "reference": "[3]"
+          },
+          {
+            "title": "Policy Pressure for Employment",
+            "description": "Pressuring the government to expand employment and promote job-oriented businesses across Nepal.",
+            "clause": "Clause 5-झ",
+            "reference": "[3]"
+          }
+        ]
+      },
+      {
+        "id": "research-capacity-publications",
+        "number": "03",
+        "title": "Research, Capacity Building & Publications",
+        "nepaliTitle": "दफा ५, दफा ६.२, दफा १९.७",
+        "introduction": "Research, worker education and accessible publications strengthen the movement’s knowledge and institutional capacity.",
+        "points": [
+          {
+            "title": "Seminars & Skill Training",
+            "description": "Organizing and participating in central, national and international training programs, workshops and seminars to enhance worker knowledge and skills.",
+            "clause": "Clause 5-ञ",
+            "reference": "[3]"
+          },
+          {
+            "title": "Honorary Membership for Research",
+            "description": "Granting honorary memberships to domestic or foreign individuals and organizations making significant financial or physical contributions to labor welfare study and research.",
+            "clause": "Clause 6.2",
+            "reference": "[4]"
+          },
+          {
+            "title": "Online News & Publications",
+            "description": "Running worker cooperative enterprises and publishing official journals, magazines and online news portals to share labor research and news.",
+            "clause": "Clause 5-न, Clause 19.7-घ",
+            "reference": "[3][5]"
+          }
+        ]
+      },
+      {
+        "id": "legislative-advocacy",
+        "number": "04",
+        "title": "Legislative Advocacy & Representation",
+        "nepaliTitle": "दफा ३०, दफा ३२",
+        "introduction": "SITUC’s mandate includes formal worker representation in lawmaking and direct institutional coordination with government.",
+        "points": [
+          {
+            "title": "Official Representation in Lawmaking",
+            "description": "Serving as the official representative body of workers on government commissions, task forces and committees formed to draft or amend labor laws and regulations.",
+            "clause": "Clause 32",
+            "reference": "[6]"
+          },
+          {
+            "title": "Government Coordination",
+            "description": "Directly coordinating with the Government of Nepal to address labor-related issues and forge institutional understandings.",
+            "clause": "Clause 30",
+            "reference": "[6]"
+          }
+        ]
+      },
+      {
+        "id": "social-welfare",
+        "number": "05",
+        "title": "Social Welfare & Institutional Initiatives",
+        "nepaliTitle": "दफा ५",
+        "introduction": "The policy establishes practical funds, cooperatives and partnerships that respond directly to workers’ everyday needs.",
+        "points": [
+          {
+            "title": "Emergency Relief Fund",
+            "description": "Operating and managing a Welfare Fund or Relief Fund (भलाई कोष / श्रमिक कल्याणकारी कोष) to assist workers during emergencies.",
+            "clause": "Clause 5-थ",
+            "reference": "[3]"
+          },
+          {
+            "title": "Direct Financial Cooperatives",
+            "description": "Operating financial institutions and cooperatives under direct confederation oversight to provide low-interest loans to workers.",
+            "clause": "Clause 5-ढ",
+            "reference": "[3]"
+          },
+          {
+            "title": "Health & Education Partnerships",
+            "description": "Running or partnering with hospitals and educational institutions to offer free and accessible healthcare and education to workers and their families.",
+            "clause": "Clause 5-ण, Clause 5-त",
+            "reference": "[3]"
+          },
+          {
+            "title": "Legal Coordination",
+            "description": "Coordinating legal mechanisms to resolve workplace disputes and grievances.",
+            "clause": "Clause 5-द",
+            "reference": "[3]"
+          }
+        ]
+      }
+    ]
+  },
+  "politicalCampaignData": {
+    "eyebrow": "Political Campaigns",
+    "title": "Collective action for workers and social justice",
+    "description": "Current campaigns, public actions and advocacy priorities led or supported by SITUC Nepal.",
+    "emptyState": {
+      "title": "No active campaign at the moment",
+      "message": "There are currently no political campaigns underway. Please check back soon for new actions, priorities and opportunities to participate."
+    },
+    "campaigns": []
+  },
+  "projectsData": [
+    {
+      "id": "worker-rights-education",
+      "code": "WRE",
+      "title": "Worker Rights Education Programme",
+      "category": "Education & Organizing",
+      "status": "Ongoing",
+      "timeframe": "2024–2026",
+      "location": "Nationwide",
+      "photo": null,
+      "photoAlt": "Workers participating in a rights education session",
+      "summary": "Practical labor-rights education for workers, representatives and emerging union leaders across Nepal.",
+      "description": "The programme strengthens workers’ understanding of labor rights, collective representation and workplace problem-solving through accessible learning and local organizing support.",
+      "objectives": [
+        "Increase practical knowledge of labor rights and workplace protections.",
+        "Strengthen the capacity of local representatives and emerging leaders.",
+        "Connect worker education with effective organization and representation."
+      ],
+      "activities": [
+        "Regional worker education sessions",
+        "Training materials in accessible language",
+        "Facilitator and union representative development"
+      ],
+      "outcome": "Workers and representatives are better equipped to identify workplace issues, communicate their rights and participate in collective solutions."
+    },
+    {
+      "id": "safe-workplaces-initiative",
+      "code": "SWI",
+      "title": "Safe Workplaces Initiative",
+      "category": "Health & Safety",
+      "status": "Ongoing",
+      "timeframe": "2025–2027",
+      "location": "Industrial Corridors",
+      "photo": null,
+      "photoAlt": "Workers reviewing occupational health and safety practices",
+      "summary": "A worker-centered initiative improving occupational safety awareness, reporting and prevention practices.",
+      "description": "The initiative works with workers and representatives to identify workplace risks, strengthen reporting procedures and support constructive dialogue on prevention and accountability.",
+      "objectives": [
+        "Improve worker awareness of occupational health and safety standards.",
+        "Strengthen workplace risk identification and reporting.",
+        "Promote responsible dialogue between workers and management."
+      ],
+      "activities": [
+        "Participatory workplace safety assessments",
+        "Health and safety awareness sessions",
+        "Reporting and referral guidance"
+      ],
+      "outcome": "Participating workplaces have stronger safety awareness and clearer practices for identifying and communicating occupational risks."
+    },
+    {
+      "id": "women-in-union-leadership",
+      "code": "WUL",
+      "title": "Women in Union Leadership",
+      "category": "Equality & Representation",
+      "status": "Planned",
+      "timeframe": "2026",
+      "location": "Selected Provinces",
+      "photo": null,
+      "photoAlt": "Women workers taking part in a leadership programme",
+      "summary": "Leadership development and organizing support designed to expand women’s representation in union structures.",
+      "description": "The project creates practical pathways for women workers to build leadership skills, strengthen networks and participate more fully in union planning and decision-making.",
+      "objectives": [
+        "Expand meaningful participation of women in union leadership.",
+        "Support practical leadership and negotiation skills.",
+        "Build stronger networks among women workers across sectors."
+      ],
+      "activities": [
+        "Leadership development workshops",
+        "Peer mentoring and sector networks",
+        "Participation and representation reviews"
+      ],
+      "outcome": "Women workers have stronger leadership pathways, peer support and opportunities to shape representative structures."
+    }
+  ],
+  "visionData": [
+    {
+      "id": 1,
+      "title": "Economic Prosperity",
+      "desc": "Supporting long-term financial growth and worker security.",
+      "icon": "TrendingUp"
+    },
+    {
+      "id": 2,
+      "title": "Safe Work Environments",
+      "desc": "Promoting occupational safety across all member sectors.",
+      "icon": "ShieldCheck"
+    },
+    {
+      "id": 3,
+      "title": "Social Security",
+      "desc": "Advocating for worker pensions, healthcare, and welfare.",
+      "icon": "HeartHandshake"
+    },
+    {
+      "id": 4,
+      "title": "Skills & Education",
+      "desc": "Providing continuous vocational training and capacity development.",
+      "icon": "GraduationCap"
+    },
+    {
+      "id": 5,
+      "title": "Policy Advocacy",
+      "desc": "Representing labor rights in government legislation.",
+      "icon": "Scale"
+    },
+    {
+      "id": 6,
+      "title": "Global Union Network",
+      "desc": "Building relationships with international labor federations.",
+      "icon": "Globe"
+    }
+  ]
+}

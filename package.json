@@ -1,0 +1,11 @@
+{
+  "name": "situc-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix situc_frontent run dev",
+    "dev:frontend": "npm --prefix situc_frontent run dev",
+    "build": "npm --prefix situc_frontent run build",
+    "start": "npm --prefix situc_frontent run start",
+    "lint": "npm --prefix situc_frontent run lint"
+  }
+}
