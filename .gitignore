@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+myenv/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+media/
+staticfiles/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.turbo/
+coverage/
